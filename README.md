@@ -38,9 +38,6 @@ After installation, import the functions you need.
 from dec521_utils import basic_statistics, create_simresults_charts, fit_10_50_90
 ```
 
-The retirement planning notebook also needs `VFISX_VFINX_monthly_returns.csv` in
-its working directory.
-
 ## Build from source
 
 From this directory, run `python -m pip install .` to install from source or
